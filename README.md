@@ -4,7 +4,7 @@ Files for  MS 274 Project.
 Title: 
 The effects of El Niño associated conditions on shiner surfperch size distributions
 
-Notebook A details how data was obtained. It species downloads for the MUR-SST and OC-CCI Chl-a data products. It also previews the data, showing variable names that will be vital to data processing.
+Notebook A details how data was obtained. It specifies downloads for the MUR-SST and OC-CCI Chl-a data products. It also previews the data, showing variable names that will be vital to data processing.
 
 Notebook B includes the initial data processing required for Figure 2. This includes making functions to read in the three variables, defining the location, making empty lists to hold data, and dividing data by month and year. In addition to producing Figure 2, this notebook includes summary statistics for SST and Chl-a.
 
